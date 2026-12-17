@@ -1,25 +1,37 @@
-Package: ImagePlotX
+Package: ImagePlotR
 Title: Tidy Adjacent Image Plotting
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: 
     person(given = "Daniel",
            family = "Faltesek",
            role = c("aut", "cre"),
            email = "daniel.faltesek@oregonstate.edu",
            comment = c(ORCID = "0000-0002-6265-518X"))
-Description: Methods for the analysis of images and plotting of images akin to Fiji/ImageJ.
-License: `use_mit_license()`
+Description: Methods for the analysis of images and plotting of images akin
+    to Fiji/ImageJ. Every function takes and returns a tibble with one row
+    per image, so results can be piped and joined with dplyr.
+License: MIT + file LICENSE
 Encoding: UTF-8
-LazyData: true
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.1.1
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 4.1.0)
 Imports:
-    dplyr,
+    utils,
+    dplyr (>= 1.1.0),
     ggplot2,
-    ggimage,
-    imager,
+    grDevices,
     magick,
     purrr,
-    tidyr,
-    colordistance,
-    moments
+    rlang,
+    stats,
+    tibble,
+    tidyr (>= 1.2.0),
+    tools
+Suggests:
+    ggimage,
+    imagefluency,
+    tesseract,
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
