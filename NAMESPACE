@@ -2,6 +2,7 @@
 
 export(color_analysis)
 export(convert_and_import)
+export(convert_and_importB)
 export(edge_analysis)
 export(fluency)
 export(imageplot_output)
@@ -9,4 +10,4 @@ export(load_images)
 export(measure_images)
 export(symmetry_analysis)
 export(thirds_images)
-export(convert_and_importB)
+importFrom(utils,globalVariables)
